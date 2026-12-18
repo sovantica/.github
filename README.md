@@ -16,11 +16,11 @@ GitHub uses this repository as a fallback for default files across all repositor
 
 This repo can also hold, as `.github/` inherits them organization-wide:
 
-- `CONTRIBUTING.md` — contributor guide
-- `SUPPORT.md` — where to get help (Discussions vs. Issues)
-- `FUNDING.yml` — GitHub Sponsors / BuyMeACoffee badges
-- `ISSUE_TEMPLATE/*.yml` — form-based issue templates
-- `PULL_REQUEST_TEMPLATE.md` — PR checklist
+- `CONTRIBUTING.md`: contributor guide
+- `SUPPORT.md`: where to get help (Discussions vs. Issues)
+- `FUNDING.yml`: GitHub Sponsors / BuyMeACoffee badges
+- `ISSUE_TEMPLATE/*.yml`: form-based issue templates
+- `PULL_REQUEST_TEMPLATE.md`: PR checklist
 
 See [GitHub's documentation](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file) for the full list and precedence rules.
 
