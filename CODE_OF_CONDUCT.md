@@ -34,7 +34,7 @@ We follow the **Community Impact Guidelines** published alongside the Contributo
 
 https://www.contributor-covenant.org/version/2/1/code_of_conduct/#enforcement-guidelines
 
-These outline four levels of response — from a private written warning through to a permanent ban — applied proportionally to the impact of the behavior.
+These outline four levels of response, from a private written warning through to a permanent ban, applied proportionally to the impact of the behavior.
 
 ## Attribution
 
